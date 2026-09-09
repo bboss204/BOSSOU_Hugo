@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="L'alternance de Hugo Bossou chez Equans en tant que Technicien Supérieur en Développement Cybersécurité.">
+    <meta name="description" content="L'alternance de Hugo Bossou à la BSPP dans le cadre de son diplôme d'ingénieur CNAM en cybersécurité, et son précédent poste chez Equans.">
     <title>Hugo Bossou | Mes débuts professionnels</title>
     <link rel="canonical" href="https://bossou-hugo.agonk3.bj/alternance.html">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Hugo Bossou | Mes débuts professionnels">
-    <meta property="og:description" content="L'alternance de Hugo Bossou chez Equans en tant que Technicien Supérieur en Développement Cybersécurité.">
+    <meta property="og:description" content="L'alternance de Hugo Bossou à la BSPP dans le cadre de son diplôme d'ingénieur CNAM en cybersécurité, et son précédent poste chez Equans.">
     <meta property="og:url" content="https://bossou-hugo.agonk3.bj/alternance.html">
     <meta property="og:image" content="https://bossou-hugo.agonk3.bj/pics/pic_profile.jpg">
     <meta property="og:locale" content="fr_FR">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Hugo Bossou | Mes débuts professionnels">
-    <meta name="twitter:description" content="L'alternance de Hugo Bossou chez Equans en tant que Technicien Supérieur en Développement Cybersécurité.">
+    <meta name="twitter:description" content="L'alternance de Hugo Bossou à la BSPP dans le cadre de son diplôme d'ingénieur CNAM en cybersécurité, et son précédent poste chez Equans.">
     <meta name="twitter:image" content="https://bossou-hugo.agonk3.bj/pics/pic_profile.jpg">
     <link rel="icon" type="image/png" href="icons/mountain.png"/>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -175,13 +175,28 @@
             text-align: center;
         }
 
-        main {
+        main.experiences-stack {
             display: flex;
-            justify-content: space-between;
-            padding: var(--spacing-lg);
+            flex-direction: column;
             gap: var(--spacing-xl);
+            padding: var(--spacing-lg);
             margin-top: 80px;
             margin-bottom: 60px;
+        }
+
+        .experience-block {
+            display: flex;
+            justify-content: space-between;
+            gap: var(--spacing-xl);
+        }
+
+        .experience-block.past {
+            padding-top: var(--spacing-xl);
+            border-top: 1px solid rgba(var(--light-color), 0.15);
+        }
+
+        .text-section-full {
+            max-width: 100%;
         }
 
         .photo-gallery {
@@ -261,7 +276,7 @@
         }
 
         @media (max-width: 768px) {
-            main {
+            .experience-block {
                 flex-direction: column;
             }
 
@@ -304,28 +319,32 @@
         </div>
     </header>
 
-    <main>
-        <div class="photo-gallery">
-            <div class="gallery-container">
-                <div class="gallery-slide active">
-                    <img src="pics/equans1.jpg" alt="Equans 1">
-                </div>
-                <div class="gallery-slide">
-                    <img src="pics/equans2.jpg" alt="Equans 2">
-                </div>
-                <div class="gallery-slide">
-                    <img src="pics/equans3.jpg" alt="Equans 3">
+    <main class="experiences-stack">
+        <section class="experience-block">
+            <div class="text-section text-section-full">
+                <h2>Actuellement en alternance à la BSPP</h2>
+                <p>Depuis septembre 2026, je poursuis mon diplôme d'ingénieur informatique du CNAM, spécialité cybersécurité, à l'ESNA en alternance avec la BSPP (Brigade de Sapeurs-Pompiers de Paris).</p>
+                <p><em>Section en cours de rédaction — plus de détails sur mes missions à venir prochainement.</em></p>
+            </div>
+        </section>
+
+        <section class="experience-block past">
+            <div class="photo-gallery">
+                <div class="gallery-container">
+                    <div class="gallery-slide active">
+                        <img src="pics/equans1.jpg" alt="Equans">
+                    </div>
                 </div>
             </div>
-        </div>
 
-        <div class="text-section">
-            <h2>Fièrement collaborateur Equans depuis septembre 2024</h2>
-            <p>Depuis septembre 2024, j'ai eu l'opportunité de commencer à mettre en pratique mes compétences dans le cadre professionnel. J'occupe actuellement le poste de Technicien Développeur en Cybersécurité au sein d'une filiale du groupe Equans. Ce métier m'apporte un enrichissement de mon bagage technique, mais aussi l'opportunité de mettre en œuvre toutes les connaissances informatiques que j'ai accumulées jusqu'à présent.</p>
-            <p>Je travaille actuellement sur l'élaboration d'un système d'automatisation des scans de vulnérabilité des produits Equans, afin de permettre à l'entreprise d'assurer la sécurité des produits qu'elle commercialise.</p>
-            <p>Mes tâches principales consistent à proposer des solutions efficaces de scan de vulnérabilité de nos produits, ainsi qu'à concevoir, grâce à la programmation, des outils internes à l'entreprise pour améliorer la sécurité.</p>
-            <p>Ce poste me permet d'enrichir constamment mon bagage technique, de découvrir les enjeux concrets de la cybersécurité, et me confirme que ce domaine est passionnant. Je continue d'apprendre et je suis déterminé à évoluer dans ce secteur.</p>
-        </div>
+            <div class="text-section">
+                <h2>Ancienne alternance : Equans (septembre 2024 - 2026)</h2>
+                <p>De septembre 2024 à 2026, j'ai eu l'opportunité de mettre en pratique mes compétences dans le cadre professionnel. J'ai occupé le poste de Technicien Développeur en Cybersécurité au sein d'une filiale du groupe Equans. Ce métier m'a apporté un enrichissement de mon bagage technique, ainsi que l'opportunité de mettre en œuvre les connaissances informatiques que j'avais accumulées jusque-là.</p>
+                <p>J'ai notamment travaillé sur l'élaboration d'un système d'automatisation des scans de vulnérabilité des produits Equans, afin de permettre à l'entreprise d'assurer la sécurité des produits qu'elle commercialise.</p>
+                <p>Mes tâches principales consistaient à proposer des solutions efficaces de scan de vulnérabilité de nos produits, ainsi qu'à concevoir, grâce à la programmation, des outils internes à l'entreprise pour améliorer la sécurité.</p>
+                <p>Ce poste m'a permis d'enrichir constamment mon bagage technique, de découvrir les enjeux concrets de la cybersécurité, et de confirmer que ce domaine est passionnant.</p>
+            </div>
+        </section>
     </main>
 
     <footer>
