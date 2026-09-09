@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bossou-hugo.agonk3.bj/sitemap.xml
