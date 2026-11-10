@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Projets et réalisations de Hugo Bossou en cybersécurité, réseaux et développement : CTF, laboratoires réseau, scripts et outils.">
-    <title>Hugo Bossou | Portfolio</title>
+    <title>Hugo Bossou | Portfolio et projets</title>
     <link rel="canonical" href="https://bossou-hugo.agonk3.bj/portfolio.html">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="website">
@@ -753,6 +753,16 @@
                 max-width: 90%;
             }
         }
+    
+        /* Ajouts : lisibilité et confort */
+        .hero-facts { font-weight: 600; color: rgba(var(--accent-color), 0.95); margin: 0 0 1.25rem; }
+        .contact-line a { color: rgba(var(--accent-color), 1); text-decoration: underline; }
+        .copyright a { color: inherit; }
+        @media (max-width: 600px) { p { text-align: left !important; hyphens: auto; } }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+            .fade-in, .timeline-item { opacity: 1 !important; transform: none !important; }
+        }
     </style>
 </head>
 <body>
@@ -846,17 +856,14 @@
                         <h3 class="project-title">Cybersécurité</h3>
                         <p class="project-description">
                             Depuis la seconde, je m'intéresse fortement à la sécurité informatique.
-                            Je suis un pratiquant régulier de CTF (Capture The Flag) et j'ai récemment terminé premier dans un CTF avec la gendarmerie nationale.
-                            Je participe à des CTF notamment avec la gendarmerie nationale.<img src="pics/hearthbleed_classement.jpg" class="project-image" alt="CTF Gendarmerie">
-                            Vous pouvez consulter mon profil LinkedIn <a href="[lien LinkedIn]" target="_blank" rel="noopener noreferrer">ici</a>.<br>
+                            Je pratique régulièrement les CTF (Capture The Flag), notamment ceux organisés avec la Gendarmerie nationale : mon équipe HeartBleed a récemment terminé à la 1re place de l'un d'eux.<img src="pics/hearthbleed_classement.jpg" loading="lazy" class="project-image" alt="CTF Gendarmerie">
+                            Vous pouvez consulter <a href="https://fr.linkedin.com/in/bossou-hugo/fr" target="_blank" rel="noopener noreferrer">mon profil LinkedIn</a>.<br>
                             Je pratique également les CTF sur des plateformes comme :
                             <a href="https://ctf.hackthebox.com/user/profile/541262" target="_blank" rel="noopener noreferrer">
                                 <img src="icons/hackthebox.png" class="small-icon" alt="Hack The Box">
                             </a>
-                            <a href="[lien TryHackMe]" target="_blank" rel="noopener noreferrer">
-                                <img src="icons/tryhackme.png" class="small-icon" alt="TryHackMe">
-                            </a>  <br>                     
-                            <img src="https://tryhackme-badges.s3.amazonaws.com/xmiu.png" alt="Your Image Badge" />
+                            <img src="icons/tryhackme.png" class="small-icon" alt="TryHackMe">  <br>                     
+                            <img src="https://tryhackme-badges.s3.amazonaws.com/xmiu.png" alt="Badge TryHackMe de xmiu" loading="lazy" />
                         </p>
                         <div class="skills-list">
                             <span class="skill-tag">CTF</span>
@@ -876,15 +883,15 @@
                         <p class="project-description">
                             J'ai développé une application Android en utilisant Java.
                             En groupe, nous avons créé une application qui permet de consulter les CVE (Common Vulnerabilities and Exposures).
-                            Vous pouvez consulter le projet sur notre github AndroidCVE <a href="[lien GitHub]" target="_blank" rel="noopener noreferrer">ici</a>.
+                            Le code est sur notre dépôt GitHub AndroidCVE.
                         </p>
-                        <img src="pics/android_cve.png" alt="Application Android CVE" class="project-image">
+                        <img src="pics/android_cve.png" loading="lazy" alt="Application Android CVE" class="project-image">
                         <p>Au sein de ce projet de groupe, j'ai principalement travaillé sur Java. J'ai permis d'aller télécharger via Java les données CVE du MITRE et de les transformer en un format exploitable pour l'application.
                             pour cela mon code java récupère les données JSON des CVE depuis le site du MITRE, les parse et les stocke dans une base de données mongodb.
                         </p>
                         <div class="skills-list">
-                            <span class="skill-tag">JAVA</span>
-                            <span class="skill-tag">Android development</span>
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">Développement Android</span>
                             <span class="skill-tag">MongoDB</span>
                             <span class="skill-tag">JSON</span>
                             <span class="skill-tag">API</span>
@@ -916,7 +923,7 @@
         <div class="project-grid">
             <div class="project-card">
                 <div class="project-image-container">
-                    <img src="pics/siteportfolio.png" alt="Mon premier site web" class="project-image">
+                    <img src="pics/siteportfolio.png" loading="lazy" alt="Mon premier site web" class="project-image">
                 </div>
                 <h4>Site Web Personnel</h4>
                 <p>Mon portfolio professionnel que vous êtes en train de consulter, développé avec HTML, CSS et JavaScript.</p>
@@ -929,13 +936,13 @@
 
             <div class="project-card">
                 <div class="project-image-container">
-                    <img src="pics/basket.png" alt="Site sur le basketball" class="project-image">
+                    <img src="pics/basket.png" loading="lazy" alt="Site sur le basketball" class="project-image">
                 </div>
                 <h4>Site sur le basketball</h4>
                 <p>Un site sur le basketball, mon premier site HTML/CSS vraiment simple, mais la nostalgie oblige à le garder.</p>
                 <div class="project-skills">
                     <span class="skill-tag">HTML</span>
-                    <span class="skill-tag">CSS </span>
+                    <span class="skill-tag">CSS</span>
                 </div>
                 </div>
                 </div>
@@ -960,20 +967,19 @@
                             En dehors des projets principaux, j'ai travaillé sur plusieurs autres initiatives.
                         </p>
                         <p>
-                            par exemple un generateur automatique de sbom en powershell.
+                            Par exemple, un générateur automatique de SBOM en PowerShell.
                         </p>
-                        <img src="pics/powershell.webp" alt="powershell logo" class="project-image">
+                        <img src="pics/powershell.webp" loading="lazy" alt="powershell logo" class="project-image">
                         <p>
                             Ce projet permet de générer automatiquement un SBOM (Software Bill of Materials) pour les applications Windows.
                             Il utilise PowerShell pour automatiser la collecte des informations sur les composants logiciels.
-                        Les sbom sont des documents qui contiennent la liste des composants logiciels d'une application, ainsi que leurs versions et licences.   
-                            ils sont essentielle en sécurité pour identifier les vulnérabilités et assurer la conformité des logiciels.
+                            Les SBOM sont des documents qui contiennent la liste des composants logiciels d'une application, ainsi que leurs versions et licences.
+                            Ils sont essentiels en sécurité pour identifier les vulnérabilités et assurer la conformité des logiciels.
                         </p>
                         <p>
-                            Si le projet vous intéresse, vous pouvez le télécharger : <a href="./powershell-sbom.ps1"><img src="icons/download.png" alt="Télécharger" class="small-icon"></a>.
                         </p>
                         <div class="skills-list">
-                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">PowerShell</span>
                             <span class="skill-tag">Automatisation</span>
                             <span class="skill-tag">Gestion de fichiers</span>
                         </div>
@@ -1012,7 +1018,7 @@
                             <span class="skill-tag">Cisco</span>
                             <span class="skill-tag">Routeurs</span>
                             <span class="skill-tag">Switchs</span>
-                            <span class="skill-tag">Firewalls</span>
+                            <span class="skill-tag">Pare-feu</span>
                         </div>
                     </div>
                 </div>
@@ -1025,7 +1031,7 @@
                             Voici un projet que j'ai réalisé en binôme sur la création d'un réseau d'entreprise complet
                             utilisant Cisco Packet Tracer.
                         </p>
-                        <img src="pics/reseaupic.png" alt="Projet Réseau" class="project-image">
+                        <img src="pics/reseaupic.png" loading="lazy" alt="Projet Réseau" class="project-image">
                         <p>
                             Ce projet comprend la configuration de routeurs, switchs, VLANs, DHCP et DNS.
                             Il a été réalisé dans le cadre de ma formation en BUT Réseaux & Télécommunications.
@@ -1050,15 +1056,14 @@
                             J'ai également réalisé un projet de réseau sécurisé en utilisant des routeurs Cisco.
                             Ce projet a été réalisé dans le cadre de ma formation en BUT Réseaux & Télécommunications.
                         </p>
-                        <img src="pics/GNS3.png" alt="Projet Réseau Sécurisé" class="project-image">
+                        <img src="pics/GNS3.png" loading="lazy" alt="Projet Réseau Sécurisé" class="project-image">
                         <p>
                             Ce projet comprend la configuration de routeurs pour sécuriser le réseau d'entreprise,
                             en utilisant des protocoles de sécurité avancés.
                             Le tout sur GNS3.
                         </p>
-                        <p>ce projet concretise mon expertise en matière de sécurité des réseaux.</p>
+                        <p>Ce projet concrétise mes compétences en sécurité des réseaux.</p>
                         <p>
-                            Si le projet vous intéresse, vous pouvez le télécharger : <a href="./reseau-securise.pkt"><img src="icons/download.png" alt="Télécharger" class="small-icon"></a>.
                         <div class="skills-list">
                             <span class="skill-tag">Cisco Packet Tracer</span>
                             <span class="skill-tag">Wireshark</span>
@@ -1095,11 +1100,11 @@
                             L'anglais est une compétence clé dans le domaine de l'informatique,
                             et je l'ai intégrée dans mon quotidien.
                         </p>
-                        <img src="pics/Cambridge.jpg" alt="certification Cambridge" class="project-image">
+                        <img src="pics/Cambridge.jpg" loading="lazy" alt="certification Cambridge" class="project-image">
                         <p>Cette certification atteste de mes compétences en anglais.
-                            J'ai obtenu le niveau B2, a terme de ma section euro au Lycée PIERRE-GILLES DE GENNES ce qui me permet de comprendre et de communiquer efficacement dans un environnement professionnel.
+                            J'ai obtenu le niveau B2 au terme de ma section européenne au lycée Pierre-Gilles-de-Gennes, ce qui me permet de comprendre et de communiquer efficacement dans un environnement professionnel.
                             La section euro m'a permis de suivre des cours en anglais, renforçant ainsi mes compétences linguistiques.
-                            J'ai acquis un niveau C1 orale j'espère pouvoir vite valider C1 au global.
+                            J'ai atteint un niveau C1 à l'oral et j'espère valider rapidement le C1 global.
                         </p>
                         
                         <div class="skills-list">
@@ -1114,15 +1119,15 @@
                 <!-- Section Langue Fon -->
                 <div class="section-content" id="fon-section">
                     <div class="project-item">
-                        <h3 class="project-title">Langue Fon & Culture Béninoise</h3>
+                        <h3 class="project-title">Langue fon et culture béninoise</h3>
                         <p class="project-description">
                             Le fon est une langue du Bénin, ma langue paternelle.
                             Je m'efforce de maîtriser cette langue et de comprendre la culture associée.
                         </p>
-                        <img src="pics/Dicofon.jpg" alt="Langue Fon" class="project-image">
+                        <img src="pics/Dicofon.jpg" loading="lazy" alt="Langue Fon" class="project-image">
                         <div class="skills-list">
                             <span class="skill-tag">Langue Fon</span>
-                            <span class="skill-tag">Culture Béninoise</span>
+                            <span class="skill-tag">Culture béninoise</span>
                         </div>
                     </div>
                 </div>
@@ -1130,14 +1135,13 @@
                 <!-- Section Autres Compétences -->
                 <div class="section-content" id="competences-com-section">
                     <div class="project-item">
-                        <h3 class="project-title">Autres Compétences Communication</h3>
+                        <h3 class="project-title">Autres compétences en communication</h3>
                         <p class="project-description">
                             En plus des langues, j'ai développé d'autres compétences en communication.
                             Notamment de l'écriture de documentation, je travaille actuellement sur la documentation de toutes mes connaissances informatiques et espère pouvoir publier très prochainement des petits guides pour plusieurs sujets que je maîtrise.
                         </p>
-                        <img src="pics/documentation.png" alt="Documentation" class="project-image">
                         <p>
-                            le site sera disponible en publication grace a notion tres prochainement <a href="https://www.notion.so/"> my Notion</a>
+                            Ces guides seront bientôt publiés sur Notion.
                         </p>
                         <div class="skills-list">
                             <span class="skill-tag">Rédaction technique</span>
@@ -1161,7 +1165,7 @@
                     <img src="icons/code.png" alt="GitHub" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iIzEwMCIgZD0iTTEyIDhMMjAgMTBsLTQgNHoiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjgiIHI9IjUiIGZpbGw9IiNmZmYiLz48L3N2Zz4='; this.alt='GitHub Icon'">
                 </a>
             </div>
-            <p class="copyright">© 2024 BOSSOU Hugo. Tous droits réservés.</p>
+            <p class="copyright">© 2026 Hugo Bossou · <a href="mailto:bossouhugo@gmail.com">bossouhugo@gmail.com</a></p>
         </div>
     </footer>
 

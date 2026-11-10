@@ -441,6 +441,16 @@
                 font-size: 1rem;
             }
         }
+    
+        /* Ajouts : lisibilité et confort */
+        .hero-facts { font-weight: 600; color: rgba(var(--accent-color), 0.95); margin: 0 0 1.25rem; }
+        .contact-line a { color: rgba(var(--accent-color), 1); text-decoration: underline; }
+        .copyright a { color: inherit; }
+        @media (max-width: 600px) { p { text-align: left !important; hyphens: auto; } }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+            .fade-in, .timeline-item { opacity: 1 !important; transform: none !important; }
+        }
     </style>
 </head>
 <body>
@@ -468,7 +478,7 @@
     <main>
         <section class="intro-section">
             <div class="intro-content">
-                <h1 class="intro-title">Mon Parcours Professionnel</h1>
+                <h1 class="intro-title">Mon parcours</h1>
                 <p class="intro-description">
                     Découvrez mon chemin vers l'expertise en cybersécurité à travers mes formations et expériences professionnelles.
                 </p>
@@ -482,7 +492,7 @@
             <div class="timeline-item left" style="animation-delay: 0.2s;">
                 <div class="timeline-content">
                     <div class="timeline-date">2019</div>
-                    <div class="timeline-title">Stage de Troisième</div>
+                    <div class="timeline-title">Stage de troisième</div>
                     <div class="timeline-text">
                         J'ai effectué mon stage de troisième dans l'entreprise Xsalto, un hébergeur web.
                         Ce stage m'a permis de découvrir le monde professionnel de l'informatique.
@@ -569,7 +579,7 @@
                     <img src="icons/code.png" alt="GitHub" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iIzEwMCIgZD0iTTEyIDhMMjAgMTBsLTQgNHoiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjgiIHI9IjUiIGZpbGw9IiNmZmYiLz48L3N2Zz4='; this.alt='GitHub Icon'">
                 </a>
             </div>
-            <p class="copyright">© 2024 BOSSOU Hugo. Tous droits réservés.</p>
+            <p class="copyright">© 2026 Hugo Bossou · <a href="mailto:bossouhugo@gmail.com">bossouhugo@gmail.com</a></p>
         </div>
     </footer>
 

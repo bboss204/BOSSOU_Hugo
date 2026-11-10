@@ -295,6 +295,16 @@
                 gap: var(--spacing-sm);
             }
         }
+    
+        /* Ajouts : lisibilité et confort */
+        .hero-facts { font-weight: 600; color: rgba(var(--accent-color), 0.95); margin: 0 0 1.25rem; }
+        .contact-line a { color: rgba(var(--accent-color), 1); text-decoration: underline; }
+        .copyright a { color: inherit; }
+        @media (max-width: 600px) { p { text-align: left !important; hyphens: auto; } }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+            .fade-in, .timeline-item { opacity: 1 !important; transform: none !important; }
+        }
     </style>
 </head>
 <body>
@@ -324,7 +334,7 @@
             <div class="text-section text-section-full">
                 <h2>Actuellement en alternance à la BSPP</h2>
                 <p>Depuis septembre 2026, je poursuis mon diplôme d'ingénieur informatique du CNAM, spécialité cybersécurité, à l'ESNA en alternance avec la BSPP (Brigade de Sapeurs-Pompiers de Paris).</p>
-                <p><em>Section en cours de rédaction — plus de détails sur mes missions à venir prochainement.</em></p>
+                <p><em>Section en cours de rédaction — plus de détails sur mes missions prochainement.</em></p>
             </div>
         </section>
 
@@ -332,7 +342,7 @@
             <div class="photo-gallery">
                 <div class="gallery-container">
                     <div class="gallery-slide active">
-                        <img src="pics/equans1.jpg" alt="Equans">
+                        <img src="pics/equans1.jpg" alt="Logo Equans">
                     </div>
                 </div>
             </div>
